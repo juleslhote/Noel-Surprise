@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noely Sambatra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="snow">❄️ ✨ ❄️ ✨ ❄️</div>
+
+  <div class="gift">🎁</div>
+
+  <h1>🎄 NOELY SAMBATRA 🎄</h1>
+
+  <p class="intro">Hafatra manokana...</p>
+
+  <button id="openBtn" onclick="openMessage()">
+    Sokafy ny hafatra azafady ❤️
+  </button>
+
+  <div id="message" class="hidden">
+    <h2>✨ Tratry ny Noely 2026 oooo! ✨</h2>
+    <p>
+      Amin'izao andro fankalazana ny Noely izao,
+      dia mirary anao sy ny ankohonanao izahay mianakavy mba hitohy
+      fahasalamana mandrakariva, fiadanana, fifaliana ary fitahiana.
+    </p>
+    <p>
+      Enga anie ny fahaterahan'i Jesosy Kristy
+      hitondra fanantenana sy fahasoavana
+      ho antsika rehetra.
+    </p>
+    <h2>❤️ Mirary dia mirary Noely sambatra ho anao sy ny ankohonanao Tompoko! ❤️</h2>
+  </div>
+
+  <div class="footer">
+    🎄 AD DISTRICT IAKORA 🎄
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
